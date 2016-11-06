@@ -2,11 +2,11 @@ Welcome to the wifi-connect- wiki!
 #  project objective and what you expect to see.# 
 Answer: the objective is that the Raspberry Pi could connect to the TUsercewireless network by setting. I expect to see that my Raspberry Pi could connect to the wifi.
 #  components needed.#
-Answer: Hardware: 1. Mac os based computer
-                  2. Raspberry Pi
-                  3. USB TO serial cable
-        Software: 1. USB-serial driver
-                  2. Terminal (installed in Mac os)
+Answer: * Hardware: 1. Mac os based computer
+                   1. Raspberry Pi
+                   1. USB TO serial cable
+        * Software: 1. USB-serial driver
+                  1. Terminal (installed in Mac os)
 # setup procedure.# 
 Answer: 1. connect the Raspberry Pi to the computer by using USB-serial cable. And log in the account with username Pi and password raspberry.
         2. type the code cd /etc/wpa_supplicant/ and press Enter and type ls in the next sentence. 
